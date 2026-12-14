@@ -1,69 +1,69 @@
-<div align="center">
-  <img src="bana.png" alt="Banner Ana Belén" width="100%">
-</div>
-
-# 
-
-Soy **desarrolladora web** apasionada por crear **experiencias interactivas, atractivas y funcionales**.  
-
-He trabajado con **Angular, Symfony y PostgreSQL**, desarrollando paneles de administración e interfaces escalables y fáciles de usar.  
-
-Me interesa especialmente la **UX, la usabilidad y la accesibilidad**, buscando siempre interfaces claras y eficientes.  
-
-✨ Siempre aprendiendo, adaptándome a nuevas tecnologías y explorando cómo la **IA** puede potenciar mis proyectos.  
-
----
-
-## 🛠️ Tecnologías y Herramientas  
-
-### 💻 Lenguajes  
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🏗️ Frameworks y Plataformas  
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
----
-
-## 📊 Estadísticas  
-
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=anabemor&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=anabemor&layout=compact&langs_count=8&theme=algolia"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anabemor&theme=algolia" alt="Ana's Streak Stats" />
+  <img src="banner.svg" alt="Ana Belén Moreno · Desarrolladora Web" width="100%">
 </p>
 
----
+# Ana Belén Moreno
 
-## 📫 Contacto
+**Desarrolladora web · Angular · Symfony · UX y accesibilidad**  
+Me gusta crear interfaces claras, paneles de administración útiles y productos fáciles de usar.
 
-<div align="center">
+<p>
+  <a href="https://anabemor-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-3B1D5A?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ana-bel%C3%A9n-moreno-420239198/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-3B1D5A?style=flat-square&logo=linkedin&logoColor=66C7E8"></a>
+  <a href="mailto:anabelenmoreno2@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-3B1D5A?style=flat-square&logo=microsoftoutlook&logoColor=white"></a>
+</p>
 
-<a href="mailto:anabelenmoreno2@hotmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
+## Sobre mí
 
-<a href="https://www.linkedin.com/in/ana-bel%C3%A9n-moreno-420239198/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+Soy desarrolladora web con especial interés en la **experiencia de usuario**, la **usabilidad** y la **accesibilidad**. He trabajado con **Angular, Symfony y PostgreSQL**, desarrollando paneles de administración e interfaces escalables.
 
-<a href="https://anabemor-portfolio.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-</a>
+Me interesa que una solución no solo funcione, sino que sea **clara, mantenible y agradable de usar**. Siempre estoy aprendiendo y explorando cómo la **IA** puede potenciar mis proyectos.
 
-</div>
+### Ahora mismo
 
----
-<div align="center">
- ✨ Gracias por visitar mi perfil. ¡Echa un vistazo a mis repositorios y proyectos!
-</div>
+- **Foco:** frontend, UX y accesibilidad.
+- **Día a día:** Angular, Symfony y bases de datos PostgreSQL.
+- **Explorando:** cómo la IA puede mejorar mi forma de desarrollar.
+
+## Proyectos seleccionados
+
+**CircoFantasia · Gestión de reservas para una escuela de circo**  
+Aplicación para gestionar las reservas de "Circo Escuela Fantasía" (mi TFG).  
+**Stack:** PHP  
+[Ver repositorio →](https://github.com/anabemor/CircoFantasia_TFG)
+
+**ProyectoDB · Tienda online de juegos de mesa**  
+Tienda online de board games con base de datos.  
+[Ver repositorio →](https://github.com/anabemor/ProyectoDB)
+
+**Tensión Diaria**  
+Aplicación web desarrollada con JavaScript.  
+**Stack:** JavaScript  
+[Ver repositorio →](https://github.com/anabemor/Tension-Diaria)
+
+**Portfolio**  
+Mi portfolio personal con proyectos y habilidades.  
+[Ver portfolio →](https://anabemor-portfolio.vercel.app/)
+
+## Tecnologías
+
+[![Tecnologías](https://skillicons.dev/icons?i=html,css,js,ts,php,angular,symfony,bootstrap,nodejs,postgres,docker,git&theme=dark&perline=12)](https://skillicons.dev)
+
+## Estadísticas
+
+<p>
+  <img height="165" alt="Estadísticas de GitHub" src="https://github-readme-stats-eight-theta.vercel.app/api?username=anabemor&show_icons=true&theme=algolia&include_all_commits=true&count_private=true">
+  <img height="165" alt="Lenguajes más usados" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=anabemor&layout=compact&langs_count=8&theme=algolia">
+</p>
+
+## Contacto
+
+Siempre abierta a charlar sobre **desarrollo web**, colaboraciones o nuevas tecnologías.
+
+<p>
+  <a href="mailto:anabelenmoreno2@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ana-bel%C3%A9n-moreno-420239198/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://anabemor-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-3B1D5A?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+</p>
+
+### ¡Gracias por visitar mi perfil!

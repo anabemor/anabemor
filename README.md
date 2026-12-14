@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Ana Belén Moreno · Desarrolladora Full Stack" width="100%">
+  <img src="bananalink.jpeg" alt="Ana Belén Moreno · Desarrolladora Full Stack" width="100%">
 </p>
 
 # Ana Belén Moreno

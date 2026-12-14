@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Ana Belén Moreno · Desarrolladora Web" width="100%">
+  <img src="banner.svg" alt="Ana Belén Moreno · Desarrolladora Full Stack" width="100%">
 </p>
 
 # Ana Belén Moreno
@@ -8,9 +8,9 @@
 Me gusta crear interfaces claras, paneles de administración útiles y productos fáciles de usar.
 
 <p>
-  <a href="https://anabemor-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-3B1D5A?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/ana-bel%C3%A9n-moreno-420239198/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-3B1D5A?style=flat-square&logo=linkedin&logoColor=66C7E8"></a>
-  <a href="mailto:anabelenmoreno2@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-3B1D5A?style=flat-square&logo=microsoftoutlook&logoColor=white"></a>
+  <a href="https://anabemor-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0A2647?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ana-bel%C3%A9n-moreno-420239198/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A2647?style=flat-square&logo=linkedin&logoColor=10A7C2"></a>
+  <a href="mailto:anabelenmoreno2@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0A2647?style=flat-square&logo=microsoftoutlook&logoColor=white"></a>
 </p>
 
 ## Sobre mí
@@ -63,7 +63,9 @@ Siempre abierta a charlar sobre **desarrollo web**, colaboraciones o nuevas tecn
 <p>
   <a href="mailto:anabelenmoreno2@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/ana-bel%C3%A9n-moreno-420239198/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://anabemor-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-3B1D5A?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://anabemor-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0A2647?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
 ### ¡Gracias por visitar mi perfil!
+
+
